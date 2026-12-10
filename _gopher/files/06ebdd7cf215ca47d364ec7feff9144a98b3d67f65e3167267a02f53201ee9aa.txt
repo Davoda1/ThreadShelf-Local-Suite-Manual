@@ -56,7 +56,7 @@ Render opens a temporary native sandbox. The page may run its own JavaScript, bu
 
 **Allow external resources in HTML previews** starts enabled in the reading settings. It permits guarded public HTTPS resources only; local/private destinations and unsupported protocols are blocked. Turning it off stops active previews and blocks further external requests, while embedded scripts/assets remain usable. It does not control ordinary conversation images or configured providers and cannot undo a completed request. The standalone offline demo does not execute these native previews.
 
-![Alternative 1.4.5 native HTML preview in dark mode, contained inside the code block](../Images/alternative-145-html-preview-dark.png)
+![Local Alternative 1.5.0. Native notebook preview in dark mode](../Images/alternative-150-native-html-preview-dark.png)
 
 ## Listen to a message
 
@@ -69,3 +69,13 @@ The desktop application can read an individual message through the optional [Tex
 A Markdown reader may render features differently from Alternative. Preserve original source exports when full provider fidelity is important. The exported file and clipboard contain conversation text: review them before sharing. Browser demo downloads use the browser’s normal save behavior.
 
 See [appearance and data](05-Settings-and-Data.md) for reading size, width, reasoning and state storage.
+
+## Reading saved interactive content
+
+Charts preserve the recorded axis values, stack groups and source data. Weighted segments, checklists, scorecards and progress intervals can appear inside nested layouts. Supported controls operate within the reading view. Saved product and image cards stay in request order at the message that owns them. If a photograph is unavailable, the caption, source or available metadata can still identify it.
+
+An exported code or writing block retains its original content for copying. JSON displayed inside a code block remains an example. Use the reading preferences to hide intermediate JSON-only responses when desired. The preference affects the view while preserving the original messages and search totals.
+
+## Icons in saved layouts
+
+To add the complete 2,457-icon catalogue from your matching exported `chat.html`, open **Settings → Reading & appearance → Export viewer icons** and choose **Import viewer icons…**. The desktop apps include 2,280 icons and share the imported catalogue on the same computer under your user profile.

@@ -1,6 +1,6 @@
 # Screenshot guides
 
-All 44 screenshots show the current public 1.4.5 interfaces with synthetic demonstration content: 18 Reader, 13 Analytics and 13 Alternative images. The galleries cover normal workflows, appearance and speech controls, plus code presentation, native HTML previews and Reader conversation cleanup. Every image is an unaltered capture of the current application interface.
+Choose an application to see its 1.5.0 desktop interface and its browser Preview or Demo. The 44 desktop screenshots cover reading, search, settings, speech and analysis. Six browser screenshots show the bundled synthetic examples. Each gallery identifies the application view shown in each image.
 
 - [Local Reader](reader-gallery.md)
 - [Local Analytics](analytics-gallery.md)

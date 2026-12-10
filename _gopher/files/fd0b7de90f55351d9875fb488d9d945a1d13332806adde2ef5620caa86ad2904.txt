@@ -46,7 +46,7 @@ A code block's **Copy** button copies that block's code. The language label is u
 
 **Settings → Reading → Wrap long code lines** and **Show code line numbers** are independent, default-off display preferences. Wrapping fits long source lines to the block width. Numbers identify logical source lines, including blank lines; wrapped continuations do not become new source lines. Numbers appear only in Code view and are never added to copied text or exports. HTML, SVG, Mermaid and chart Render views have no line-number gutter. Returning to Code restores the selected presentation.
 
-![Reader 1.4.5 Code view with wrapping and display-only line numbers enabled](../Images/reader-145-code-options-dark.png)
+![Local Reader 1.5.0. Code in dark mode](../Images/reader-150-native-code-options-dark.png)
 
 ## Markdown, mathematics and diagrams
 
@@ -93,6 +93,10 @@ A citation opens a destination only when the retained message's metadata binds t
 
 Automation suggestions, maps, dynamic components and unsupported markup remain passive labels or safe source where no supported local representation exists. No schedule is created by reading an old automation suggestion. No map tiles, live exchange rates or missing interactive data are invented.
 
+## Icons in saved layouts
+
+The public desktop apps include 2,280 icons. To use the full set of 2,457 from a matching export, open **Settings → Appearance → Import export viewer icons** in Reader and select your exported `chat.html`. Reader extracts the recognized icon definitions locally. Reader and Alternative share the imported catalogue in your user profile. The conversation archive and screenshots do not need to be uploaded.
+
 ## Safe formatting and HTML previews
 
 Ordinary prompts and responses can show safe inline HTML formatting, including `<mark>` and spans with bounded text/background colors. Scripts, event handlers, URL-bearing CSS and styles that affect the application are rejected. Numeric VeniceAI markers such as `^1^` appear as small theme-aware badges; they do not invent a source URL. Code and mathematical expressions remain protected.
@@ -101,7 +105,7 @@ Complete HTML5 documents in unlabelled, `unknown`, `html`, `htm` or `html5` code
 
 The HTML viewport uses the code block’s full interior width and a responsive 16:9 ratio, without an extra frame or surrounding margin. It stays clipped inside the reading pane during initial display, application zoom, resizing and scrolling. The loading surface is transparent against the code-block background; a failed preview shows an error with its source available. These HTML-specific dimensions do not change Code, SVG, Mermaid or chart layouts.
 
-![Reader 1.4.5 HTML preview uses the code-block interior with no line-number gutter](../Images/reader-145-html-preview-light.png)
+![Local Reader 1.5.0. Native HTML preview](../Images/reader-150-native-html-preview-light.png)
 
 Render opens a temporary native sandbox. The page may run its own JavaScript, but has no Node.js or application API and cannot read the archive, settings or arbitrary local files. Permissions, popups, downloads, navigation and form submissions are restricted. Leaving the conversation or returning to Code destroys the preview and its temporary state.
 
@@ -122,3 +126,11 @@ Enable the optional [Text-to-Speech](text-to-speech.md) feature to add speaker b
 Markdown preserves the retained message/code text in a readable document. The JSON option serializes the open conversation object, including retained source fields where available. Despite the interface wording, it is not guaranteed to be a byte-for-byte reconstruction of the provider's original entire export file. Neither option is a complete Local backup with all collections, bookmarks and reading positions.
 
 Related: [Search](search.md), [Appearance](appearance.md), [Backup](../Data/backup.md).
+
+## Saved cards, galleries and source text
+
+A saved carousel belongs to its requesting message. Each card keeps its recorded position, caption and resource reference. Rich layouts can contain nested Markdown, responsive tables, weighted segments, partial intervals, scorecards, numbered timelines and typed charts. Expand the message or its reasoning section to read long content. A recovered resource can change the layout after the conversation opens.
+
+Use the image preferences to allow remote image loading. If access fails, the rest of the message remains readable. Retry after restoring access and check whether the same host is reachable from your machine. Use Copy on a code block or export the whole message when you need the exact underlying text, including line endings retained in the block.
+
+The compact conversation header remembers its expanded or collapsed position. The option to hide intermediate JSON-only responses changes which messages and matching hits are displayed. It keeps the stored conversation, ranked order, totals and Analytics capture intact.
